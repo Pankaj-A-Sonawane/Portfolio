@@ -1,0 +1,407 @@
+<!DOCTYPE html><html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pankaj Sonawane · GenAI Engineer</title><meta name="description" content="Pankaj Sonawane, GenAI engineer and team contributor building multi-agent systems, RAG and production GenAI backends."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"></head><body><a class="skip" href="#main">Skip to content</a>
+<div id="loader" aria-hidden="true"><pre class="boot" id="boot"></pre><div class="lbl">Initialising portfolio</div><div class="count" id="count">0</div><div class="bar"><i id="lbar"></i></div></div>
+<canvas id="neural" aria-hidden="true"></canvas><div id="sky" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"></div><div id="navbar" aria-hidden="true"></div>
+<div class="hud" aria-hidden="true"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i><span class="hud-a">SYS://PANKAJ.AI · <b id="hudPage">HOME</b></span><span class="hud-b" id="hudClock">--:--:-- IST</span><span class="hud-d">GENAI ENGINEER · BENGALURU · 12.97°N 77.59°E</span></div>
+<nav class="top" aria-label="Primary">
+ <a href="#/home" class="logo" data-link>Pankaj</a>
+ <div class="links"><span class="pill" aria-hidden="true"></span>
+ <a href="#/about" data-link>About</a><a href="#/stack" data-link>Stack</a><a href="#/work" data-link>Work</a><a href="#/playground" data-link>Playground</a><a href="#/experience" data-link>Experience</a><a href="#/credentials" data-link>Credentials</a><a href="#/contact" data-link>Contact</a>
+ </div>
+ <button class="kbd" id="cmdBtn" type="button" aria-label="Open command menu">⌘K</button>
+ <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle light and dark theme"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="5"/><path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></button>
+ <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</nav>
+<div id="mnav" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+ <a href="#/home" data-link><small>00</small>Home</a><a href="#/about" data-link><small>01</small>About</a><a href="#/stack" data-link><small>02</small>Stack</a><a href="#/work" data-link><small>03</small>Work</a><a href="#/playground" data-link><small>04</small>Playground</a><a href="#/experience" data-link><small>05</small>Experience</a><a href="#/credentials" data-link><small>06</small>Credentials</a><a href="#/contact" data-link><small>07</small>Contact</a>
+</div>
+<nav class="dots" aria-label="Page index">
+ <a href="#/home" data-link><span>Home</span><i></i></a><a href="#/about" data-link><span>About</span><i></i></a><a href="#/stack" data-link><span>Stack</span><i></i></a><a href="#/work" data-link><span>Work</span><i></i></a><a href="#/playground" data-link><span>Playground</span><i></i></a><a href="#/experience" data-link><span>Experience</span><i></i></a><a href="#/credentials" data-link><span>Credentials</span><i></i></a><a href="#/contact" data-link><span>Contact</span><i></i></a>
+</nav>
+<div id="cmdk" role="dialog" aria-modal="true" aria-label="Command menu"><div class="box"><input id="cmdIn" type="text" placeholder="Jump to a page…" aria-label="Search pages" aria-controls="cmdList" autocomplete="off"><ul id="cmdList" role="listbox"></ul></div></div>
+<div class="sr-only" aria-live="polite" id="announcer"></div>
+
+<main id="main" tabindex="-1">
+<section class="hero" data-page="home" data-title="Home">
+ <canvas id="globe" aria-hidden="true"></canvas><div class="grid-floor" aria-hidden="true"></div>
+ <div class="wrap" style="width:100%">
+ <a class="badge" href="#/paula" data-link><b>LIVE</b> Paula · multi-agent service desk for 12,000 users →</a>
+
+<h1 class="name" id="heroName" aria-label="Pankaj Sonawane"><span class="row">Pankaj</span><span class="row two">Sonawane</span></h1>
+ <div class="hero-sub">
+ <p>GenAI engineer building <strong>agentic systems that do real work</strong>: multi-agent orchestration, RAG over enterprise knowledge and production-grade backends. Currently <span class="typed" id="typed"></span></p>
+ <div class="ctas"><a class="btn primary" href="#/work" data-link><span>See my work</span><svg viewBox="0 0 24 24"><path d="M5 12h12l-5-5 1.4-1.4L21 13l-7.6 7.4L12 19l5-5H5z"/></svg></a><a class="btn" href="#/playground" data-link><span>Ask my portfolio</span></a></div>
+ </div>
+ <div class="hero-meta"><span><i class="dot"></i>Open to GenAI / AI FDE conversations</span><span>Bengaluru, IN</span><a href="https://www.linkedin.com/in/pankaj-sonawane-genai-developer/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/Pankaj-A-Sonawane" target="_blank" rel="noopener">GitHub ↗</a></div>
+ </div>
+</section>
+
+<section data-page="about" data-title="About"><div class="wrap">
+ <p class="eyebrow">01 — About</p>
+ <h2 class="rv">I turn messy enterprise problems into <em>agents that ship.</em></h2>
+ <p class="lead rv">I'm a <strong>GenAI engineer at Accenture</strong> with about three years of experience, previously at <strong>Cognizant</strong>. I've built a multi-agent IT service-desk assistant that went live for 12,000 users and a hybrid RAG chatbot for financial services. On MarketMorph I <strong>lead a team of five</strong>, own the service end to end and led its security handover. I care about the unglamorous parts that make AI dependable: retrieval quality, evaluation, tracing, cost, secure code and safe tool use.</p>
+ <div class="agrid g2" style="margin-top:4rem">
+ <figure class="acard term rv" aria-label="Code sample: an agent supervisor routing a request">
+ <div class="term-bar"><i></i><i></i><i></i><span>paula/supervisor.py</span><b>python</b></div>
+ <pre class="term-body" id="termBody" aria-hidden="true"></pre>
+ <figcaption class="sr-only">A Python snippet where a supervisor agent classifies intent, tries an approved remote fix through an MCP tool, falls back to knowledge retrieval and always logs to the ticket.</figcaption>
+ </figure>
+ <div class="acard rv"><h3 class="ah">How I work</h3>
+ <ul class="checks">
+ <li><b>Start with the workflow, not the model.</b> Map who does what today, then decide where an agent helps.</li>
+ <li><b>Ground everything.</b> Retrieval with citations, tools with explicit permissions, and a clear path to a human.</li>
+ <li><b>Make the team clear.</b> Break big work into clear subtasks so everyone knows what to build and why.</li>
+ <li><b>Ship it clean.</b> Measured quality, realistic timelines and code that passes security scans.</li>
+ </ul></div>
+ </div>
+ <div class="bento" style="margin-top:1.2rem">
+ <div class="cell rv"><h3>Local time</h3><div class="clock" id="clock">--:--<small>IST</small></div><p id="clockLine" style="margin-top:.8rem"></p></div>
+ <div class="cell rv"><h3>Working on now</h3><ul class="list"><li>In-house LLM tracing &amp; evaluation</li><li>Agent reliability patterns</li></ul></div>
+ <div class="cell rv"><h3>Exploring</h3><div class="chips"><span class="chip">Evals</span><span class="chip">AI FDE</span></div></div>
+ </div>
+ <nav class="pager" aria-label="Page navigation"><a class="prev" href="#/home" data-link><small>← Previous</small><b>Home</b></a><a class="next" href="#/stack" data-link><small>Next →</small><b>Stack</b></a></nav>
+</div></section>
+
+<section data-page="stack" data-title="Stack"><div class="wrap">
+ <p class="eyebrow">02 — Stack</p>
+ <h2 class="rv">Everything orbits <em>GenAI.</em></h2>
+ <p class="lead rv">Inner ring: the AI core. Middle ring: the backend and cloud that make it production-ready. Outer ring: the tooling that keeps it observable, secure and shippable. Hover or focus any tool to pause the orbit and inspect it.</p>
+ <div class="solar-wrap">
+ <div class="solar" id="solar" role="group" aria-label="Skills orbiting GenAI">
+ <div class="sun"><span>GEN<br>AI</span></div>
+ <div class="orbit o1" style="--d:38s"></div><div class="orbit o2" style="--d:60s"></div><div class="orbit o3" style="--d:90s"></div>
+ </div>
+ <div class="legend"><span><b>◯</b>AI core</span><span><b>◌</b>Backend &amp; cloud</span><span><b>⋯</b>Ops &amp; tooling</span></div>
+ <div class="inspect" aria-live="polite" id="inspect"><small>Inspector</small><strong>Pick a tool</strong><p>Hover, tap or tab to any label to see how I use it.</p></div>
+ </div>
+ <nav class="pager" aria-label="Page navigation"><a class="prev" href="#/about" data-link><small>← Previous</small><b>About</b></a><a class="next" href="#/work" data-link><small>Next →</small><b>Work</b></a></nav>
+</div></section>
+
+<section data-page="work" data-title="Work"><div class="wrap">
+ <p class="eyebrow">03 — Selected work</p>
+ <h2 class="rv">Three systems. <em>Real users.</em></h2>
+ <div class="missions">
+ <a class="mission acard rv" href="#/paula" data-link aria-label="Open case study: Paula, multi-agent service desk">
+ <div>
+ <span class="mtag">Cognizant · Agentic AI · Live</span>
+ <h3>Paula</h3>
+ <p class="sub">Multi-agent IT service desk on voice and chat</p>
+ <p class="ov">A supervisor agent that understands the issue, runs approved Nexthink fixes, guides users step by step from 120,000+ knowledge articles and keeps the ServiceNow ticket updated, handing over to a person only when needed.</p>
+ <div class="mstats"><span><b>~80%</b>issues handled</span><span><b>35→9</b>24/7 team</span><span><b>12K</b>users</span></div>
+ <span class="open-cs">Open case study <b>→</b></span>
+ </div>
+ <div class="mvis" aria-hidden="true"><svg viewBox="0 0 400 320">
+ <path class="edge" id="e1" d="M200 160 L70 60"/><path class="edge" id="e2" d="M200 160 L330 60"/><path class="edge" id="e3" d="M200 160 L70 260"/><path class="edge" id="e4" d="M200 160 L330 260"/>
+ <circle class="pkt" r="3"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle>
+ <circle class="pkt" r="3"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
+ <circle class="pkt" r="3"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle>
+ <circle class="pkt" r="3"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion></circle>
+ <circle class="ring" cx="200" cy="160" r="34"/><circle cx="200" cy="160" r="30" fill="var(--text)" opacity=".92"/><text x="200" y="164" text-anchor="middle" style="fill:var(--bg);font-weight:700">PAULA</text>
+ <circle class="node" cx="70" cy="60" r="8"/><text class="aglabel" x="70" y="38" text-anchor="middle">NEXTHINK</text>
+ <circle class="node hollow" cx="330" cy="60" r="8" style="animation-delay:.6s"/><text class="aglabel" x="330" y="38" text-anchor="middle">RAG · KBA</text>
+ <circle class="node" cx="70" cy="260" r="8" style="animation-delay:1.2s"/><text class="aglabel" x="70" y="292" text-anchor="middle">SERVICENOW</text>
+ <circle class="node hollow" cx="330" cy="260" r="8" style="animation-delay:1.8s"/><text class="aglabel" x="330" y="292" text-anchor="middle">HUMAN</text>
+ </svg></div>
+ <span class="bignum" aria-hidden="true">01</span>
+ </a>
+ <a class="mission acard rv" href="#/ragbot" data-link aria-label="Open case study: RAG chatbot for financial services">
+ <div>
+ <span class="mtag">Cognizant · Hybrid RAG</span>
+ <h3>RAG Chatbot</h3>
+ <p class="sub">Hybrid RAG chatbot for financial services</p>
+ <p class="ov">A chatbot that answers questions from financial-services documents by combining keyword and vector search, reranking the results and replying with citations, or saying it doesn't know.</p>
+
+<div class="mstats"><span><b>Hybrid</b>keyword + vector</span><span><b>Cited</b>answers</span><span><b>Finance</b>domain</span></div>
+ <span class="open-cs">Open case study <b>→</b></span>
+ </div>
+ <div class="mvis" aria-hidden="true"><svg viewBox="0 0 400 320">
+ <path class="edge" id="r1" d="M40 160 C100 160 110 80 175 80"/><path class="edge" id="r2" d="M40 160 C100 160 110 240 175 240"/><path class="edge" id="r3" d="M205 80 C255 80 255 160 285 160"/><path class="edge" id="r4" d="M205 240 C255 240 255 160 285 160"/><path class="edge" id="r5" d="M325 160 L385 160"/>
+ <circle class="pkt" r="3"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#r1"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#r2"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#r3"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#r4"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath href="#r5"/></animateMotion></circle>
+ <text x="20" y="145">QUERY</text>
+ <circle class="node" cx="190" cy="80" r="8"/><text class="aglabel" x="190" y="58" text-anchor="middle">BM25</text>
+ <circle class="node hollow" cx="190" cy="240" r="8" style="animation-delay:.8s"/><text class="aglabel" x="190" y="272" text-anchor="middle">VECTOR</text>
+ <circle class="ring" cx="305" cy="160" r="22"/><circle cx="305" cy="160" r="18" fill="var(--text)"/><text x="305" y="205" text-anchor="middle">FUSE + RERANK</text>
+ <text class="aglabel" x="390" y="145" text-anchor="end">ANSWER</text>
+ </svg></div>
+ <span class="bignum" aria-hidden="true">02</span>
+ </a>
+ <a class="mission acard rv" href="#/marketmorph" data-link aria-label="Open case study: MarketMorph, GenAI marketing content platform">
+ <div>
+ <span class="mtag">Accenture · GenAI marketing</span>
+ <h3>MarketMorph</h3>
+ <p class="sub">One input, platform-ready marketing content for every channel</p>
+ <p class="ov">Built for the marketing team: add documents, URLs, audio or video, extract the content, and an LLM turns it into content for Instagram, Facebook, LinkedIn, WhatsApp and SEM ads. I led a team of five, owned the service end to end and led the security handover with zero scan flags.</p>
+ <div class="mstats"><span><b>5</b>engineers led</span><span><b>5</b>platforms</span><span><b>0</b>security flags</span></div>
+ <span class="open-cs">Open case study <b>→</b></span>
+ </div>
+ <div class="mvis" aria-hidden="true"><svg viewBox="0 0 400 320">
+ <path class="edge" id="m1" d="M45 160 L110 160"/><path class="edge" id="m2" d="M150 160 L225 160"/>
+ <path class="edge" id="o1" d="M275 160 C320 160 320 40 368 40"/><path class="edge" id="o2" d="M275 160 C320 160 320 100 368 100"/><path class="edge" id="o3" d="M275 160 L368 160"/><path class="edge" id="o4" d="M275 160 C320 160 320 220 368 220"/><path class="edge" id="o5" d="M275 160 C320 160 320 280 368 280"/>
+ <circle class="pkt" r="3"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#m1"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#m2"/></animateMotion></circle>
+ <circle class="pkt" r="3"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#o1"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="2.3s" repeatCount="indefinite"><mpath href="#o3"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#o5"/></animateMotion></circle>
+ <circle class="node" cx="30" cy="160" r="8"/><text x="30" y="140" text-anchor="middle">INPUT</text>
+ <rect x="110" y="140" width="40" height="40" fill="none" stroke="var(--text)"/><text x="130" y="200" text-anchor="middle">EXTRACT</text>
+ <circle class="ring" cx="250" cy="160" r="26"/><rect x="232" y="142" width="36" height="36" fill="var(--text)" transform="rotate(45 250 160)"/><text x="250" y="210" text-anchor="middle">LLM + RULES</text>
+ <circle class="node" cx="372" cy="40" r="6"/><text class="aglabel" x="360" y="26" text-anchor="end">INSTAGRAM</text>
+ <circle class="node hollow" cx="372" cy="100" r="6"/><text class="aglabel" x="360" y="88" text-anchor="end">FACEBOOK</text>
+ <circle class="node" cx="372" cy="160" r="6"/><text class="aglabel" x="360" y="148" text-anchor="end">LINKEDIN</text>
+ <circle class="node hollow" cx="372" cy="220" r="6"/><text class="aglabel" x="360" y="240" text-anchor="end">WHATSAPP</text>
+ <circle class="node" cx="372" cy="280" r="6"/><text class="aglabel" x="360" y="300" text-anchor="end">SEM ADS</text>
+ </svg></div>
+ <span class="bignum" aria-hidden="true">03</span>
+ </a>
+ </div>
+ <nav class="pager" aria-label="Page navigation"><a class="prev" href="#/stack" data-link><small>← Previous</small><b>Stack</b></a><a class="next" href="#/playground" data-link><small>Next →</small><b>Playground</b></a></nav>
+</div></section>
+<!-- PAULA CASE STUDY
+ Confirmed by Pankaj: scale, workflow, KBA count, Nexthink-first logic, ServiceNow logging, escalation, feedback loop, team 35→9, ~80% handled, 10K tickets/month, 8-person build team.
+ DRAFTED (edit to match reality before publishing): timeline, personal ownership, LLM/framework/vector store/cloud, voice implementation, engineering challenges. Search for data-draft. -->
+<section data-page="paula" data-title="Paula"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="#/work" data-link>Work</a><span aria-hidden="true">/</span><span aria-current="page">Paula</span></nav>
+ <span class="mtag">Case study 01 · Cognizant · Live in production</span>
+ <h2 class="cs-title rv">Paula</h2>
+ <p class="lead rv">A <strong>multi-agent IT service desk</strong> that answered calls and chats for <strong>12,000 users across 1,000+ applications</strong>. Paula understood the problem, fixed it remotely when an approved script existed, guided the user step by step when it didn't, and kept the ServiceNow ticket accurate the whole way through. People stepped in only when they were genuinely needed.</p>
+ <div class="meta rv">
+ <div><small>My role</small><b>GenAI Engineer</b></div>
+ <div><small>Build team</small><b>8 engineers</b></div>
+ <div data-draft><small>Timeline</small><b>~9 months to go-live</b></div>
+ <div><small>Coverage</small><b>24/7 · voice + chat</b></div>
+ </div>
+
+ <div class="sub-head"><p class="eyebrow">Impact</p><h3 class="h-sm">What changed after <em>go-live</em></h3></div>
+ <div class="impact">
+ <div class="acard kpi hero-kpi rv"><div class="before-after"><span class="old">35 people</span><span class="arrow" aria-hidden="true">→</span><span class="num" data-count="9">0</span><span class="num"><small>&nbsp;people</small></span></div><p>The 24/7 service-desk team went from <strong>35 (5 leads)</strong> to <strong>9 (2 leads)</strong> once Paula and its automation took over L1 work.</p></div>
+ <div class="acard kpi rv"><div class="num"><span data-count="80">0</span><small>%</small></div><p>of issues resolved by Paula without a person. Routing happened mainly on user request or for a genuinely new issue.</p></div>
+ <div class="acard kpi rv"><div class="num"><span data-count="10">0</span><small>K/mo</small></div><p>tickets flowing through the desk every month.</p></div>
+ <div class="acard kpi rv"><div class="num"><span data-count="120">0</span><small>K+</small></div><p>knowledge articles (KBAs) with troubleshooting steps, searchable by the RAG agent.</p></div>
+ <div class="acard kpi rv"><div class="num"><span data-count="12">0</span><small>K</small></div><p>users supported, from printers and laptops to licences for ProArc, AutoCAD and Microsoft 365.</p></div>
+ </div>
+
+<div class="sub-head"><p class="eyebrow">Architecture</p><h3 class="h-sm">Five layers, one <em>conversation</em></h3><p>Three agents do the visible work through MCP tool servers, but a production service desk needs more around them: voice, identity, guardrails, a supervisor that owns the conversation, a clean handoff and a loop that learns. Select any component.</p></div>
+ <div class="arch">
+ <div class="layers" id="archLayers">
+ <div class="acard layer rv"><small>1 · Channels</small><div class="nodes"><button type="button" class="anode" data-k="voice">Voice call</button><button type="button" class="anode" data-k="chat">Teams / web chat</button></div></div>
+ <div class="acard layer rv"><small>2 · Edge</small><div class="nodes"><button type="button" class="anode" data-k="speech">Speech in / out</button><button type="button" class="anode" data-k="identity">Identity &amp; context</button><button type="button" class="anode" data-k="safety">PII &amp; safety filter</button></div></div>
+ <div class="acard layer orchestration rv"><small>3 · Orchestration</small><div class="nodes"><button type="button" class="anode core" data-k="paula">Paula supervisor</button><button type="button" class="anode" data-k="state">Conversation state</button><button type="button" class="anode" data-k="policy">Policy &amp; approvals</button></div></div>
+ <div class="acard layer rv"><small>4 · Specialist agents</small><div class="nodes"><button type="button" class="anode core" data-k="nexthink">Nexthink agent</button><button type="button" class="anode core" data-k="rag">RAG knowledge agent</button><button type="button" class="anode core" data-k="snow">ServiceNow agent</button><button type="button" class="anode" data-k="handoff">Human handoff</button></div></div>
+ <div class="acard layer rv"><small>4b · Tool layer</small><div class="nodes"><button type="button" class="anode core" data-k="mcp">MCP tool servers</button></div></div>
+ <div class="acard layer rv"><small>5 · Systems</small><div class="nodes"><button type="button" class="anode" data-k="nxsys">Nexthink remote actions</button><button type="button" class="anode" data-k="kbsys">KBA index · 120K+</button><button type="button" class="anode" data-k="snsys">ServiceNow ITSM</button></div></div>
+ </div>
+ <div class="rails">
+ <div class="acard rail rv"><small>Cross-cutting</small><div class="nodes"><button type="button" class="anode" data-k="obs">Observability</button><button type="button" class="anode" data-k="eval">Evaluation</button><button type="button" class="anode" data-k="loop">Knowledge loop</button></div></div>
+ </div>
+ <div class="acard arch-detail" id="archDetail" aria-live="polite"><p class="eyebrow">Component</p><h3>Paula supervisor</h3><p>Select a component above to see what it does and why it is there.</p></div>
+ </div>
+
+ <div class="sub-head"><p class="eyebrow">End-to-end flow</p><h3 class="h-sm">From "it's broken" to <em>closed ticket</em></h3><p>Use the arrow keys to move through the stages.</p></div>
+ <div class="stages" id="stages" role="tablist" aria-label="Paula workflow stages" style="--n:5"></div>
+ <div class="acard stage-panel" id="stagePanel" role="tabpanel" tabindex="0"></div>
+
+ <div class="sub-head"><p class="eyebrow">See it run</p><h3 class="h-sm">Three tickets, three <em>paths</em></h3><p>A simulated conversation with the agents lighting up as they work and the ticket filling itself in. Data is illustrative.</p></div>
+ <div class="chat">
+ <div class="acard chat-win">
+ <div class="pg-sugg" style="padding-top:1.2rem" id="simPick">
+ <button type="button" data-s="0">Outlook keeps crashing</button><button type="button" data-s="1">AutoCAD licence error</button><button type="button" data-s="2">A brand-new VPN error</button>
+ </div>
+ <div class="chat-log" id="simLog" aria-live="polite"></div>
+ <div class="chat-foot"><span id="simStatus">Pick a scenario</span><button type="button" id="simReplay">Replay</button></div>
+ </div>
+ <div class="acard agent-map" id="agentMap">
+ <div class="am" data-a="paula"><i></i><span>Paula supervisor</span><small>understand · route</small></div>
+ <div class="am" data-a="nexthink"><i></i><span>Nexthink agent</span><small>diagnose · fix</small></div>
+ <div class="am" data-a="rag"><i></i><span>RAG agent</span><small>guide · cite</small></div>
+ <div class="am" data-a="snow"><i></i><span>ServiceNow agent</span><small>log · route</small></div>
+ <div class="am" data-a="human"><i></i><span>Human engineer</span><small>new issues</small></div>
+ <div class="ticket" id="ticket"><b>INC — not created yet</b></div>
+ </div>
+ </div>
+
+ <div class="sub-head" data-draft><p class="eyebrow">Stack</p><h3 class="h-sm">What it was <em>built with</em></h3></div>
+ <div class="techgrid" data-draft>
+ <div class="acard rv"><h3>Models</h3><ul><li>Azure OpenAI GPT-4o<small>Reasoning, routing, step rewriting</small></li><li>GPT-4o mini<small>Fast intent and yes/no classification</small></li><li>text-embedding-3-large<small>KBA embeddings</small></li></ul></div>
+ <div class="acard rv"><h3>Orchestration</h3><ul><li>LangGraph<small>Supervisor + specialist agents as a state graph</small></li><li>MCP<small>Standard tool servers for Nexthink, KBA search and ServiceNow</small></li><li>Python · FastAPI<small>Agent and tool services</small></li><li>Redis<small>Session and step state</small></li></ul></div>
+ <div class="acard rv"><h3>Knowledge</h3><ul><li>Azure AI Search<small>Hybrid keyword + vector search with semantic reranking</small></li><li>Ingestion pipeline<small>KBA parsing, chunking, metadata, de-duplication</small></li></ul></div>
+ <div class="acard rv"><h3>Channels &amp; tools</h3><ul><li>Azure Communication Services + Azure AI Speech<small>Calls, streaming speech-to-text, neural voice</small></li><li>Azure Bot Service<small>Teams and web chat</small></li><li>Nexthink API · ServiceNow Table API<small>Remote actions and incidents</small></li><li>Application Insights<small>Traces, latency and cost</small></li></ul></div>
+ </div>
+
+ <div class="sub-head" data-draft><p class="eyebrow">My part</p><h3 class="h-sm">What I <em>owned</em></h3></div>
+ <div class="agrid g3" data-draft>
+ <div class="acard crew-card lead-agent rv"><span class="role">Owned</span><h3 class="ah">RAG knowledge agent</h3><p>Turned 120,000+ KBAs into a reliable retrieval layer and the step-by-step guidance flow.</p><ul><li>KBA ingestion, chunking and metadata</li><li>Hybrid search and reranking</li><li>Step-at-a-time guidance with citations</li></ul></div>
+ <div class="acard crew-card rv"><span class="role">Built</span><h3 class="ah">ServiceNow tools</h3><p>The tools Paula used to keep the ticket truthful from first word to closure.</p><ul><li>ServiceNow MCP server: create, update, resolve</li><li>Work notes for every step taken</li><li>Assignment-group routing with a summary</li></ul></div>
+ <div class="acard crew-card rv"><span class="role">Contributed</span><h3 class="ah">Quality &amp; feedback loop</h3><p>Made sure the system could be measured and would improve over time.</p><ul><li>Golden set built from real tickets</li><li>Regression checks before releases</li><li>New resolutions back into the KBA pipeline</li></ul></div>
+ </div>
+
+ <div class="sub-head" data-draft><p class="eyebrow">Voice</p><h3 class="h-sm">How a <em>phone call</em> worked</h3></div>
+ <div class="voice" data-draft>
+ <div class="acard vstep rv"><i aria-hidden="true">☎</i><b>Call in</b><small>Telephony</small><p>The call is answered and the caller is matched to their user record.</p></div>
+ <div class="acard vstep rv"><i aria-hidden="true">≋</i><b>Listen</b><small>Streaming STT</small><p>Speech becomes text as the user talks, with IT vocabulary such as app names.</p></div>
+ <div class="acard vstep rv"><i aria-hidden="true">◈</i><b>Think</b><small>Paula</small><p>Same agents as chat. Steps are rewritten to be short and easy to say aloud.</p></div>
+
+<div class="acard vstep rv"><i aria-hidden="true">◐</i><b>Speak</b><small>Neural TTS</small><p>One step at a time. The user can interrupt, say "done", "repeat" or "agent".</p></div>
+ <div class="acard vstep rv"><i aria-hidden="true">⇄</i><b>Hand over</b><small>Warm transfer</small><p>If needed, the call moves to an engineer with the ticket and summary ready.</p></div>
+ </div>
+
+ <div class="sub-head" data-draft><p class="eyebrow">Hard problems</p><h3 class="h-sm">What broke, and how we <em>fixed it</em></h3></div>
+ <div class="storycard acard rv" data-draft><h3 class="ah">1 · The right article, buried under its own copies</h3><div class="story">
+ <div><h4>Problem</h4><p>With 120,000+ KBAs written over years, search often returned three versions of the same Outlook fix, or a chunk that started at step 4. Users got half a procedure or an outdated one.</p></div>
+ <div><h4>What I did</h4><p>Chunked by procedure instead of by size, so a fix and all its steps stayed together. Tagged each chunk with application, OS and last-reviewed date, removed duplicates by content fingerprint and kept the newest. Switched to hybrid search with reranking.</p></div>
+ <div><h4>Result</h4><p>Guidance arrived as one complete, current procedure. We tracked this on a golden set of real tickets so every change to retrieval was measured before release.</p></div></div></div>
+ <div class="storycard acard rv" data-draft><h3 class="ah">2 · Fifteen steps is a lot to hear on a phone</h3><div class="story">
+ <div><h4>Problem</h4><p>Reading a full KBA aloud lost callers after step three, and long pauses while the model thought felt like a dropped call.</p></div>
+ <div><h4>What I did</h4><p>Built a step state machine: one short spoken step, wait for "done", then the next. Steps were rewritten for speech, the response was streamed to voice and Paula acknowledged the user immediately while tools ran.</p></div>
+ <div><h4>Result</h4><p>Users could follow along, pause and resume, and every confirmed step went straight into the ticket's work notes.</p></div></div></div>
+ <div class="storycard acard rv" data-draft><h3 class="ah">3 · An agent that can run scripts must be boring and safe</h3><div class="story">
+ <div><h4>Problem</h4><p>Remote actions change a user's machine. A retry or a misheard confirmation could run the same fix twice or run the wrong one.</p></div>
+ <div><h4>What I did</h4><p>Only allow-listed scripts mapped to known issues, explicit user consent before running, an idempotency key per ticket and action, and a health check after every run.</p></div>
+ <div><h4>Result</h4><p>Fixes were repeatable and auditable, and a failed check moved the user straight to guided steps or a person.</p></div></div></div>
+
+ <div class="sub-head"><p class="eyebrow">Design decisions</p><h3 class="h-sm">Why it was built <em>this way</em></h3></div>
+ <div class="concepts">
+ <details class="acard concept"><summary><small>01</small>Fix first, explain second<i>+</i></summary><div class="body">Almost every L1 issue had a Nexthink remote action. Running an approved fix is faster and more reliable than asking a user to follow steps, so Paula always checked for a script before reaching for the knowledge base.</div></details>
+ <details class="acard concept"><summary><small>02</small>One step at a time<i>+</i></summary><div class="body">The RAG agent gave steps line by line and waited for the user. This kept people on track and gave the ticket a precise record of what was tried.</div></details>
+ <details class="acard concept"><summary><small>03</small>The ticket is the memory<i>+</i></summary><div class="body">Every step and every answer went into ServiceNow as it happened. If a person had to take over, they started from a complete history instead of asking the user to repeat everything.</div></details>
+ <details class="acard concept"><summary><small>04</small>Humans on request, always<i>+</i></summary><div class="body">A user could ask for a person at any time. Unresolved and new issues were routed to the right team based on the nature of the problem.</div></details>
+ <details class="acard concept"><summary><small>05</small>Every human fix teaches Paula<i>+</i></summary><div class="body">When an engineer solved a new issue, the resolution was documented and fed back into the flow, so the next user with that issue was helped by Paula.</div></details>
+ <details class="acard concept"><summary><small>06</small>Specialists over MCP<i>+</i></summary><div class="body">Separate agents with narrow tools are easier to test, secure and change. Each system is exposed as an MCP server, so agents discover tools through one standard interface and permissions are enforced at the server, not in prompts.</div></details>
+ </div>
+
+ <a class="acard next-mission" href="#/ragbot" data-link><div><small>Next case study</small><strong>RAG Chatbot</strong></div><b aria-hidden="true">→</b></a>
+ <a class="backlink" href="#/work" data-link>← All work</a>
+</div></section>
+<!-- RAG CHATBOT: kept general. Confirm data sources, stack and any metrics before adding them. -->
+<section data-page="ragbot" data-title="RAG Chatbot"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="#/work" data-link>Work</a><span aria-hidden="true">/</span><span aria-current="page">RAG Chatbot</span></nav>
+ <span class="mtag">Case study 02 · Cognizant · Hybrid RAG</span>
+ <h2 class="cs-title rv">RAG<br>Chatbot</h2>
+ <p class="lead rv">A <strong>RAG chatbot for financial services</strong>. Users ask questions in plain language; the bot finds the right passages in the organisation's documents and answers <strong>only from them, with citations</strong>. Finance is full of exact terms, codes and numbers, so pure vector search wasn't enough. It was built on <strong>hybrid RAG</strong>.</p>
+ <div class="meta rv"><div><small>My role</small><b>GenAI Engineer</b></div><div><small>Approach</small><b>Hybrid RAG</b></div><div><small>Domain</small><b>Financial services</b></div><div><small>Output</small><b>Cited answers</b></div></div>
+ <div class="sub-head"><p class="eyebrow">Pipeline</p><h3 class="h-sm">Two searches, one <em>grounded answer</em></h3></div>
+ <div class="stages" style="--n:6">
+ <div class="stage"><small>01</small><span>Ingest</span></div><div class="stage"><small>02</small><span>Chunk + embed</span></div><div class="stage"><small>03</small><span>Hybrid search</span></div><div class="stage"><small>04</small><span>Fuse + rerank</span></div><div class="stage"><small>05</small><span>Generate</span></div><div class="stage"><small>06</small><span>Cite / decline</span></div>
+ </div>
+ <div class="agrid g3" style="margin-top:2rem">
+ <div class="acard rv"><span class="stepn">01</span><h3 class="ah">Why hybrid</h3><p>Vector search understands meaning ("how do I close my account"), while keyword search (BM25) catches exact terms such as product names, clause numbers and codes. Running both and fusing the results gets the best of each.</p></div>
+ <div class="acard rv"><span class="stepn">02</span><h3 class="ah">Retrieval that ranks well</h3><p>Results from both searches are merged with reciprocal rank fusion, then reranked so the most relevant passages reach the model. Chunks carry metadata such as document, section and date.</p></div>
+ <div class="acard rv"><span class="stepn">03</span><h3 class="ah">Answers you can trust</h3><p>The model answers only from retrieved passages and cites them. If the evidence is weak, the bot says it doesn't know instead of guessing, which matters in finance.</p></div>
+ </div>
+ <div class="tags"><span>Hybrid RAG</span><span>BM25</span><span>Vector search</span><span>Embeddings</span><span>Reranking</span><span>Python</span><span>Citations</span></div>
+ <a class="acard next-mission" href="#/marketmorph" data-link><div><small>Next case study</small><strong>MarketMorph</strong></div><b aria-hidden="true">→</b></a>
+ <a class="backlink" href="#/work" data-link>← All work</a>
+</div></section>
+
+<section data-page="marketmorph" data-title="MarketMorph"><div class="wrap">
+ <nav class="crumb" aria-label="Breadcrumb"><a href="#/work" data-link>Work</a><span aria-hidden="true">/</span><span aria-current="page">MarketMorph</span></nav>
+ <span class="mtag">Case study 03 · Accenture · GenAI marketing</span>
+ <h2 class="cs-title rv">Market<br>Morph</h2>
+ <p class="lead rv">A GenAI platform for the <strong>marketing team</strong>. They provide a source (a document, web page, audio or video), the platform <strong>extracts its content</strong>, and an LLM uses that content to create <strong>platform-ready content for Instagram, Facebook, LinkedIn, WhatsApp and SEM ads</strong>. Each platform has its own defined rules for how the content must be written. Here I <strong>led a team of five</strong> and owned the service end to end.</p>
+ <div class="meta rv"><div><small>My role</small><b>GenAI engineer</b></div><div><small>Team</small><b>5 engineers</b></div><div><small>Users</small><b>Marketing team</b></div><div><small>Security</small><b>0 scan flags at handover</b></div></div>
+
+ <div class="sub-head"><p class="eyebrow">Leadership</p><h3 class="h-sm">Leading the team, <em>owning the outcome</em></h3><p>I was responsible for delivering the targets, not only my own code: an end-to-end service, a team of juniors who needed clear direction, and a security handover with nothing left open.</p></div>
+ <div class="acard lead-band rv">
+ <div class="team" aria-hidden="true"><svg viewBox="0 0 300 300">
+ <path class="edge" id="t1" d="M150 150 L150 40"/><path class="edge" id="t2" d="M150 150 L255 115"/><path class="edge" id="t3" d="M150 150 L215 245"/><path class="edge" id="t4" d="M150 150 L85 245"/><path class="edge" id="t5" d="M150 150 L45 115"/>
+ <circle class="pkt" r="3"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#t1"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="2.1s" repeatCount="indefinite"><mpath href="#t2"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#t3"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="2s" repeatCount="indefinite"><mpath href="#t4"/></animateMotion></circle><circle class="pkt" r="3"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#t5"/></animateMotion></circle>
+ <circle class="ring" cx="150" cy="150" r="30"/><circle cx="150" cy="150" r="26" fill="var(--text)"/><text x="150" y="154" text-anchor="middle" style="fill:var(--bg);font-weight:700">TEAM</text>
+ <circle class="node" cx="150" cy="40" r="9"/><circle class="node" cx="255" cy="115" r="9" style="animation-delay:.5s"/><circle class="node" cx="215" cy="245" r="9" style="animation-delay:1s"/><circle class="node" cx="85" cy="245" r="9" style="animation-delay:1.5s"/><circle class="node" cx="45" cy="115" r="9" style="animation-delay:2s"/>
+ <text x="150" y="290" text-anchor="middle">TASKS · TIMELINES · DELIVERY</text>
+ </svg></div>
+ <div class="agrid g2" style="margin-top:0">
+ <div><span class="stepn" style="font-size:2rem;margin-bottom:.6rem">01</span><h3 class="ah">End-to-end ownership</h3><p>Took responsibility for a complete service, from requirement to delivery, while leading the team to the targets.</p></div>
+ <div><span class="stepn" style="font-size:2rem;margin-bottom:.6rem">02</span><h3 class="ah">Clear tasks for the team</h3><p>Made sure juniors understood each task, broke big work into subtasks and distributed it across the team.</p></div>
+ <div><span class="stepn" style="font-size:2rem;margin-bottom:.6rem">03</span><h3 class="ah">Budgets &amp; timelines</h3><p>Estimated the effort for new requirements and committed to delivery timelines.</p></div>
+ <div><span class="stepn" style="font-size:2rem;margin-bottom:.6rem">04</span><h3 class="ah">Security handover</h3><p>Led the security handover, delivering code with no flags across all three scanners.</p></div>
+ </div>
+ </div>
+ <div class="scan-row">
+ <div class="acard scan-card rv"><span class="tool">Checkmarx · code security</span><div class="res">0 <small>FLAGS</small></div><p>Static application security testing passed clean.</p><div class="bar"><i></i></div></div>
+ <div class="acard scan-card rv"><span class="tool">SonarQube · code quality</span><div class="res">0 <small>FLAGS</small></div><p>No quality or security issues flagged.</p><div class="bar"><i></i></div></div>
+ <div class="acard scan-card rv"><span class="tool">Sonatype · dependencies</span><div class="res">0 <small>FLAGS</small></div><p>Open-source dependencies cleared.</p><div class="bar"><i></i></div></div>
+ </div>
+
+ <div class="sub-head"><p class="eyebrow">Flow</p><h3 class="h-sm">Input, extraction, <em>content creation</em></h3></div>
+ <div class="stages" style="--n:3">
+ <div class="stage"><small>01</small><span>Input</span></div><div class="stage"><small>02</small><span>Extraction</span></div><div class="stage"><small>03</small><span>Content creation</span></div>
+ </div>
+ <div class="agrid g3" style="margin-top:2rem">
+ <div class="acard rv"><span class="stepn">01</span><h3 class="ah">Input</h3><p>The marketer uploads documents or audio and video files, or adds URLs. Inputs are validated and stored per user and session.</p></div>
+ <div class="acard rv"><span class="stepn">02</span><h3 class="ah">Extraction</h3><p>The content is extracted from each source: text from documents and web pages, and transcripts from audio and video.</p></div>
+ <div class="acard rv"><span class="stepn">03</span><h3 class="ah">Content creation</h3><p>The LLM uses the extracted content to write for the chosen platform, following the rules defined for that platform.</p></div>
+ </div>
+ <div class="sub-head"><p class="eyebrow">Platform rules</p><h3 class="h-sm">Same source, <em>five channels</em></h3><p>Rules are defined for each platform on how content should be created, so one source becomes the right content for every channel.</p></div>
+ <div class="plat">
+ <div class="acard rv"><span class="ico">01</span><h3 class="ah">Instagram</h3></div>
+ <div class="acard rv"><span class="ico">02</span><h3 class="ah">Facebook</h3></div>
+ <div class="acard rv"><span class="ico">03</span><h3 class="ah">LinkedIn</h3></div>
+ <div class="acard rv"><span class="ico">04</span><h3 class="ah">WhatsApp</h3></div>
+ <div class="acard rv"><span class="ico">05</span><h3 class="ah">SEM ads</h3></div>
+ </div>
+ <div class="tags"><span>Python</span><span>FastAPI</span><span>Pydantic</span><span>AWS Lambda</span><span>API Gateway</span><span>S3</span><span>LLM</span><span>Platform rules</span><span>Checkmarx</span><span>SonarQube</span><span>Sonatype</span></div>
+ <a class="acard next-mission" href="#/paula" data-link><div><small>Back to first case study</small><strong>Paula</strong></div><b aria-hidden="true">→</b></a>
+ <a class="backlink" href="#/work" data-link>← All work</a>
+</div></section>
+
+<section data-page="playground" data-title="Playground"><div class="wrap">
+ <p class="eyebrow">04 — Playground</p>
+ <h2 class="rv">Don't read my CV. <em>Interrogate it.</em></h2>
+ <p class="lead rv">This is a small <strong>retrieval-augmented assistant running entirely in your browser</strong>. It searches a knowledge base about my work, answers only from what it finds, cites its sources, refuses when evidence is weak and blocks prompt injection. Open the trace to watch it think.</p>
+ <div class="pg">
+ <div class="acard pg-chat">
+ <div class="pg-log" id="pgLog" aria-live="polite"></div>
+ <div class="pg-sugg" id="pgSugg"></div>
+ <form class="pg-form" id="pgForm"><label class="sr-only" for="pgIn">Ask a question</label><input id="pgIn" type="text" placeholder="Ask what a 2027 hiring manager would ask…" autocomplete="off" maxlength="300"><button class="cut primary" type="submit">Ask</button></form>
+ </div>
+ <div class="acard pg-side">
+
+
+
+
+<div class="pg-tabs" role="tablist"><button type="button" role="tab" id="tabT" aria-selected="true" aria-controls="paneT">Trace</button><button type="button" role="tab" id="tabS" aria-selected="false" aria-controls="paneS">Retrieval</button></div>
+ <div class="pg-pane" id="paneT" role="tabpanel" aria-labelledby="tabT"><p class="hint">Each step of the pipeline lights up as it runs.</p><div id="traceList"></div></div>
+ <div class="pg-pane" id="paneS" role="tabpanel" aria-labelledby="tabS" hidden><p class="hint">BM25 scores for every document. The highlighted ones were used.</p><div id="docList"></div></div>
+ <div class="pg-stats"><div><small>Latency</small><b id="stLat">—</b></div><div><small>Top score</small><b id="stTop">—</b></div><div><small>Grounded</small><b id="stG">—</b></div></div>
+ </div>
+ </div>
+ <p class="pg-note">No external model is called. Retrieval is BM25 over a curated knowledge base, and answers are pre-written per document so nothing is invented. It is the same pattern I use in production: retrieve, check the evidence, answer with citations or decline.</p>
+ <nav class="pager" aria-label="Page navigation"><a class="prev" href="#/work" data-link><small>← Previous</small><b>Work</b></a><a class="next" href="#/experience" data-link><small>Next →</small><b>Experience</b></a></nav>
+</div></section>
+
+<section data-page="experience" data-title="Experience"><div class="wrap">
+ <p class="eyebrow">05 — Experience</p>
+ <h2 class="rv">The <em>path</em> so far.</h2>
+ <div class="timeline" id="timeline"><div class="fill" id="tlFill"></div>
+ <div class="job rv"><span class="when">Present</span><h3>Accenture</h3><h4>Custom Software Engineering Analyst · GenAI · MarketMorph</h4><p>MarketMorph is a GenAI platform for the marketing team that extracts content from documents, URLs, audio and video and turns it into platform-specific content for Instagram, Facebook, LinkedIn, WhatsApp and SEM ads.</p>
+ <ul><li>Led a team of five to deliver the targets, taking responsibility for an end-to-end service.</li><li>Made sure juniors understood their tasks, broke big work into subtasks and distributed it.</li><li>Estimated budgets for new requirements and set delivery timelines.</li><li>Led the security handover, delivering code with no flags in Checkmarx, SonarQube and Sonatype.</li></ul>
+ <div class="tags"><span>FastAPI</span><span>AWS Lambda</span><span>LLM</span><span>Checkmarx</span><span>SonarQube</span><span>Sonatype</span></div></div>
+ <div class="job rv"><span class="when">Previously</span><h3>Cognizant</h3><h4>GenAI Engineer</h4><p>Part of the eight-person team that built Paula, a multi-agent IT service desk on voice and chat. It went live for about 12,000 users, handled around 80% of issues and helped the 24/7 support team move from 35 people to 9. Also built a hybrid RAG chatbot for financial services that answers from documents with citations.</p><div class="tags"><span>Multi-agent</span><span>Hybrid RAG</span><span>MCP</span><span>Nexthink</span><span>ServiceNow</span></div></div>
+ </div>
+ <nav class="pager" aria-label="Page navigation"><a class="prev" href="#/playground" data-link><small>← Previous</small><b>Playground</b></a><a class="next" href="#/credentials" data-link><small>Next →</small><b>Credentials</b></a></nav>
+</div></section>
+
+<section data-page="credentials" data-title="Credentials"><div class="wrap">
+ <p class="eyebrow">06 — Credentials</p>
+ <h2 class="rv">Verified, <em>not just listed.</em></h2>
+ <div class="certs">
+ <div class="acard cert rv"><span class="issuer">Anthropic</span><h3>Claude Certified Developer – Professional</h3><p>Completes all five Claude certifications.</p></div>
+ <div class="acard cert rv"><span class="issuer">Databricks</span><h3>Generative AI Engineer Associate</h3><p>Building and evaluating GenAI applications on Databricks.</p></div>
+ <div class="acard cert rv"><span class="issuer">AWS</span><h3>Certified Developer – Associate</h3><p>Developing and deploying applications on AWS.</p></div>
+ </div>
+ <nav class="pager" aria-label="Page navigation"><a class="prev" href="#/experience" data-link><small>← Previous</small><b>Experience</b></a><a class="next" href="#/contact" data-link><small>Next →</small><b>Contact</b></a></nav>
+</div></section>
+
+<section data-page="contact" data-title="Contact" class="contact"><div class="wrap">
+ <p class="eyebrow" style="justify-content:center">07 — Contact</p>
+ <h2 class="rv">Let's build <em>something real.</em></h2>
+ <p class="lead rv" style="margin-inline:auto">Hiring for GenAI, agentic systems or AI forward-deployed work? I'd be glad to talk.</p>
+ <a class="mail" href="mailto:pkjsonawane@gmail.com">pkjsonawane@gmail.com</a>
+ <p style="margin-top:1rem"><a class="mail" style="margin-top:0;font-size:clamp(1.2rem,3vw,2rem)" href="tel:+917722023146">+91 77220 23146</a></p>
+ <div class="socials">
+ <a class="cut primary" href="https://www.linkedin.com/in/pankaj-sonawane-genai-developer/" target="_blank" rel="noopener">LinkedIn ↗</a>
+ <a class="cut" href="https://github.com/Pankaj-A-Sonawane" target="_blank" rel="noopener">GitHub ↗</a>
+ </div>
+ <nav class="pager" aria-label="Page navigation"><a class="prev" href="#/credentials" data-link><small>← Previous</small><b>Credentials</b></a><a class="next" href="#/home" data-link><small>Back to →</small><b>Home</b></a></nav>
+</div></section>
+</main>
+<footer id="footer"><span>© 2027 Pankaj Sonawane</span><span>Press <kbd class="k">⌘</kbd> <kbd class="k">K</kbd> or <kbd class="k">/</kbd> to jump · <kbd class="k">←</kbd><kbd class="k">→</kbd> between pages</span><a href="#/home" data-link>Back to top ↑</a></footer>
+<script src="js/app.js" defer></script></body></html>
